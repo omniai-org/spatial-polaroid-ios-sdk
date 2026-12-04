@@ -2,6 +2,16 @@
 
 面向 iOS 18+ 的 Swift Package。将 SHARP 768 Core ML 输出烘焙为 16 个按逆深度排序的层，使用 Metal 播放和导出视频。适用于非商业研究。项目独立开发，与 Apple 无关联。
 
+## 权重下载
+
+模型页提供许可、版本和完整文件列表。Hugging Face 需要先在模型页接受许可，再使用账户的读取权限。 [Hugging Face 模型页](https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768) · [ModelScope 模型页](https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768)
+
+| 文件 | 下载 |
+| --- | --- |
+| `sharp-768-group4.mlmodelc.tar` | [Hugging Face](https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768/resolve/main/sharp-768-group4.mlmodelc.tar) · [ModelScope](https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768/resolve/master/sharp-768-group4.mlmodelc.tar) |
+
+权重为 SHARP 的衍生模型，仅供非商业研究。手动下载时请同时保留模型仓库中的 `LICENSE_MODEL`。
+
 ## Swift Package 产品
 
 - `SharpSpatialSDK` 提供权重安装、sRGB 解码、Core ML 推理、Metal 烘焙、交互播放和 MP4 导出。
