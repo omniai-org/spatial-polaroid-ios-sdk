@@ -1,0 +1,10 @@
+.build/
+.swiftpm/
+DerivedData/
+*.xcarchive
+*.ipa
+*.mlmodelc/
+*.mlpackage/
+*.tar
+*.zip
+.DS_Store
